@@ -36,4 +36,3 @@ The pretrained model weights for EFEM are available through GitHub Releases.
 - **Dataset:** The original dataset are available through the download link above.
 - **Pretrained weights:** The pretrained model weights are provided through GitHub Releases.
 - **Demonstration:** The EFEM inference process is presented in the video above.
-- **Documentation:** Installation, training, inference, and evaluation instructions will be provided in this repository.
