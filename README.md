@@ -6,7 +6,7 @@ Official repository for the PyTorch implementation of EFEM for cooperative-targe
 
 EFEM jointly optimizes ellipse extraction and cross-frame matching for cooperative-target-based orientation measurement in challenging industrial environments.
 
-<img width="2498" height="1274" alt="image" src="https://github.com/user-attachments/assets/6bf56226-d826-4ef0-9e04-b05416fb51ad" />
+<img width="10420" height="5640" alt="figure_1" src="https://github.com/user-attachments/assets/92fe8a61-76bf-4c05-b7a6-d2c5abd1207f" />
 
 
 ## Demo Video
