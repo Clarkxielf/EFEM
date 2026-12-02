@@ -19,7 +19,7 @@ https://github.com/user-attachments/assets/196b860a-237b-4e92-bbbb-6b3bc897a86a
 
 ## Dataset
 
-The original dataset and corresponding annotations used in this study are available for download via Quark Cloud Drive.
+The original dataset used in this study are available for download via Quark Cloud Drive.
 
 - **Download link:** [Quark Cloud Drive](https://pan.quark.cn/s/22bc6122513b?pwd=1yPE)
 - **Access code:** `1yPE`
@@ -33,7 +33,7 @@ The pretrained model weights for EFEM are available through GitHub Releases.
 ## Repository Status
 
 - **Source code:** The PyTorch implementation of EFEM is provided through this repository.
-- **Dataset:** The original dataset and corresponding annotations are available through the download link above.
+- **Dataset:** The original dataset are available through the download link above.
 - **Pretrained weights:** The pretrained model weights are provided through GitHub Releases.
 - **Demonstration:** The EFEM inference process is presented in the video above.
 - **Documentation:** Installation, training, inference, and evaluation instructions will be provided in this repository.
